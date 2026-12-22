@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JXU+bH7v19Eye7M1soiYGyC55RU</id>
+  <title>arXiv Query: search_query=&amp;id_list=2304.10541,2405.07335,2310.13700,2304.03652&amp;start=0&amp;max_results=10</title>
+  <updated>2026-07-13T13:38:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2304.10541,2405.07335,2310.13700,2304.03652" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2304.03652v3</id>
+    <title>An Accessible Toolkit for 360 VR Studies</title>
+    <updated>2023-10-23T17:42:19Z</updated>
+    <link href="https://arxiv.org/abs/2304.03652v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.03652v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Virtual reality is expected to play a significant role in the transformation of education and psychological studies. The possibilities for its application as a visual research method can be enhanced as established frameworks and toolkits are made more available to users, not just developers, advocates, and technical academics, enhancing its controlled study impact. With an accessible first design approach, we can overcome accessibility constraints and tap into new research potential. The open-sourced toolkit demonstrates how game engine technologies can be utilized to immerse participants in a 360-video environment with curated text displayed at pre-set intervals. Allowing for researchers to guide participants through virtual experiences intuitively through a desktop application while the study unfolds in the users VR headset.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-07T13:59:57Z</published>
+    <arxiv:comment>for associated github repo, https://github.com/corriedotdev/vr-360-player</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Corrie Green</name>
+    </author>
+    <author>
+      <name>Chloë Farr</name>
+    </author>
+    <author>
+      <name>Yang Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.13700v1</id>
+    <title>Augmenting Heritage: An Open-Source Multiplatform AR Application</title>
+    <updated>2023-09-28T16:36:25Z</updated>
+    <link href="https://arxiv.org/abs/2310.13700v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.13700v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI NeRF algorithms, capable of cloud processing, have significantly reduced hardware requirements and processing efficiency in photogrammetry pipelines. This accessibility has unlocked the potential for museums, charities, and cultural heritage sites worldwide to leverage mobile devices for artifact scanning and processing. However, the adoption of augmented reality platforms often necessitates the installation of proprietary applications on users' mobile devices, which adds complexity to development and limits global availability. This paper presents a case study that demonstrates a cost-effective pipeline for visualizing scanned museum artifacts using mobile augmented reality, leveraging an open-source embedded solution on a website.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-28T16:36:25Z</published>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Corrie Green</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.10541v2</id>
+    <title>Modular 3D Interface Design for Accessible VR Applications</title>
+    <updated>2024-03-08T11:50:55Z</updated>
+    <link href="https://arxiv.org/abs/2304.10541v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.10541v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Designed with an accessible first design approach, the presented paper describes how exploiting humans proprioception ability in 3D space can result in a more natural interaction experience when using a 3D graphical user interface in a virtual environment. The modularity of the designed interface empowers the user to decide where they want to place interface elements in 3D space allowing for a highly customizable experience, both in the context of the player and the virtual space. Drawing inspiration from todays tangible interfaces used, such as those in aircraft cockpits, a modular interface is presented taking advantage of our natural understanding of interacting with 3D objects and exploiting capabilities that otherwise have not been used in 2D interaction. Additionally, the designed interface supports multimodal input mechanisms which also demonstrates the opportunity for the design to cross over to augmented reality applications. A focus group study was completed to better understand the usability and constraints of the designed 3D GUI.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-08T17:07:46Z</published>
+    <arxiv:comment>This preprint has not undergone peer review or any post-submission corrections. The Version of Record of this contribution will be published in Springer Nature Computer Science book series in Volume HCI International 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <arxiv:journal_ref>Virtual, Augmented and Mixed Reality. HCII 2023</arxiv:journal_ref>
+    <author>
+      <name>Corrie Green</name>
+    </author>
+    <author>
+      <name>Dr Yang Jiang</name>
+    </author>
+    <author>
+      <name>Dr John Isaacs</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-35634-6_2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-35634-6_2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.07335v1</id>
+    <title>Tremor Reduction for Accessible Ray Based Interaction in VR Applications</title>
+    <updated>2024-05-12T17:07:16Z</updated>
+    <link href="https://arxiv.org/abs/2405.07335v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.07335v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Comparative to conventional 2D interaction methods, virtual reality (VR) demonstrates an opportunity for unique interface and interaction design decisions. Currently, this poses a challenge when developing an accessible VR experience as existing interaction techniques may not be usable by all users. It was discovered that many traditional 2D interface interaction methods have been directly converted to work in a VR space with little alteration to the input mechanism, such as the use of a laser pointer designed to that of a traditional cursor. It is recognized that distanceindependent millimetres can support designers in developing interfaces that scale in virtual worlds. Relevantly, Fitts law states that as distance increases, user movements are increasingly slower and performed less accurately. In this paper we propose the use of a low pass filter, to normalize user input noise, alleviating fine motor requirements during ray-based interaction. A development study was conducted to understand the feasibility of implementing such a filter and explore its effects on end users experience. It demonstrates how an algorithm can provide an opportunity for a more accurate and consequently less frustrating experience by filtering and reducing involuntary hand tremors. Further discussion on existing VR design philosophies is also conducted, analysing evidence that supports multisensory feedback and psychological models. The completed study can be downloaded from GitHub.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-12T17:07:16Z</published>
+    <arxiv:comment>The pre-print contains 7 pages, 5 figures and 4 tables. The attached pre-print is an extract containing some information about the completed study results, the full paper is in review at the appropriate journal. This pre-print is released to support developers implementing tremor reduction solutions for VR now as its been in the review process for years</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Dr Corrie Green</name>
+    </author>
+    <author>
+      <name>Dr Yang Jiang</name>
+    </author>
+    <author>
+      <name>Dr John Isaacs</name>
+    </author>
+    <author>
+      <name>Dr Michael Heron</name>
+    </author>
+  </entry>
+</feed>
