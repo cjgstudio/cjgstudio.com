@@ -9,17 +9,21 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title> CJG Studio | XR Games & Research 👋</title>
+    <title> CJG Studio | Home 👋</title>
     <meta name="description"
-        content="Independent XR lab and games publisher. Experimental games and research in spatial interaction, 3D interfaces, accessibility and optimization.">
+        content="Software and Unity specialists developing simulations and more for clients nationwide.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="apple-touch-icon" href="icon.ico">
     <link rel='shortcut icon' type='image/x-icon' href='assets/images/icon.ico' />
 
     <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,500, 400,600,800,900" rel="stylesheet">
 
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
-        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/brands.css"
+        integrity="sha384-7xAnn7Zm3QC1jFjVc1A6v/toepoG3JXboQYzbM0jrPzou9OFXm/fY6Z/XiIebl/k" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/fontawesome.css"
+        integrity="sha384-ozJwkrqb90Oa3ZNb+yKFW2lToAWYdTiF1vt8JiH5ptTGHTGcN7qdoR1F95e0kYyG" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css"
+        integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous">
 
     <!--Fonts-->
     <link rel="stylesheet" href="assets/fonts/stylesheet.css">
@@ -40,6 +44,8 @@
     <link rel="stylesheet" href="assets/css/responsive.css" />
     <script src="assets/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
 
 </head>
 
@@ -48,6 +54,30 @@
             <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
         <![endif]-->
 
+    <!-- <div class='preloader'>
+        <div class='loaded'>&nbsp;</div>
+    </div>
+    -->
+    <!-- Load Facebook SDK for JavaScript -->
+    <div id="fb-root"></div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s);
+            js.id = id;
+            js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js#xfbml=1&version=v2.12&autoLogAppEvents=1';
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+    </script>
+
+    
+
+    <!-- Your customer chat code -->
+    <div class="fb-customerchat" attribution=setup_tool page_id="1119579004734094" theme_color="#e80a89"
+        logged_in_greeting="Hello! Here to help!" logged_out_greeting="Hello! Here to help!">
+    </div>
+    <!-- <script src="assets/js/cookie.js"></script> -->
     <div class="culmn">
         <header id="main_menu" class="header navbar-fixed-top">
             <div class="main_menu_bg">
@@ -76,10 +106,13 @@
 
                                         <ul class="nav navbar-nav navbar-right">
                                             <li><a href="#about">About</a></li>
-                                            <li><a href="#work">Games</a></li>
-                                            <li><a href="#research">Research</a></li>
-                                            <li><a href="https://outlook.office365.com/owa/calendar/vrconsultation@cjgstudio.com/bookings/"
-                                                    target="_blank" rel="noopener">Contact</a></li>
+                                            <li><a href="#work">Projects</a></li>
+                                            <li><a href="mailto:games@cjgstudio.com">Contact</a></li>
+                                            <li>
+                                                <a> <i class="fa fa-circle available"
+                                                        aria-hidden="true"></i>Available</a>
+                                            </li>
+
                                         </ul>
 
                                     </div>
@@ -110,11 +143,11 @@
                         <div class="landing-container wow fadeInLeft">
                             CREATIVE
                             <span class="txt-rotate" data-period="2000"
-                                data-rotate='[ "JAMS", "GAMES", "RESEARCH", "INTERFACES", "WORLDS" ]'></span>
+                                data-rotate='[ "JAMS", "GAMES", "SOLUTIONS", "TECH", "PEOPLE", "CLIENTS" ]'></span>
                             <div class="header-text">
-                                XR lab and games publisher — shipping experimental games and the research behind them.
+                                VR Studio, developing immersive games and VR experiences.
                             </div>
-                            <button onclick="location.href='https://outlook.office365.com/owa/calendar/vrconsultation@cjgstudio.com/bookings/'" type="submit">Set up a Call 👋</button>
+                            <button onclick="location.href='https://outlook.office365.com/owa/calendar/vrconsultation@cjgstudio.com/bookings/'" type="submit">Let's Talk 👋</button>
                         </div>
                     </div>
                 </div>
@@ -137,11 +170,11 @@
                             <div class="col-sm-3 ">
                                 <div class="single_service ">
                                     <div class="single_service_icon ">
-                                        <i class="fas fa-vr-cardboard"></i>
+                                        <i class="fas fa-street-view"></i>
                                     </div>
                                     <div class="single_service_content ">
-                                        <h4>XR Spatial Research</h4>
-                                        <p>Published research in presence and physics based interaction</p>
+                                        <h4>Virtual Reality</h4>
+                                        <p>Innovative research in physics based interaction</p>
                                     </div>
                                 </div>
                             </div>
@@ -149,11 +182,11 @@
                             <div class="col-sm-3 ">
                                 <div class="single_service ">
                                     <div class="single_service_icon ">
-                                        <i class="fas fa-cubes"></i>
+                                        <i class="fa fa-gamepad "></i>
                                     </div>
                                     <div class="single_service_content ">
-                                        <h4>3D Interfaces</h4>
-                                        <p>Modular spatial UI, designed for hands and controllers</p>
+                                        <h4>Games</h4>
+                                        <p>In house multiplatform development and publishing</p>
                                     </div>
                                 </div>
                             </div>
@@ -161,11 +194,11 @@
                             <div class="col-sm-3 ">
                                 <div class="single_service ">
                                     <div class="single_service_icon ">
-                                        <i class="fas fa-universal-access"></i>
+                                        <i class="fa fa-terminal "></i>
                                     </div>
                                     <div class="single_service_content ">
-                                        <h4>Accessibility</h4>
-                                        <p>Inclusive interaction design so everyone can play</p>
+                                        <h4>C#/C++</h4>
+                                        <p>Distrubuted services across multiplatform</p>
                                     </div>
                                 </div>
                             </div>
@@ -174,11 +207,11 @@
                             <div class="col-sm-3 ">
                                 <div class="single_service ">
                                     <div class="single_service_icon ">
-                                        <i class="fas fa-tachometer-alt"></i>
+                                        <i class="fa fa-television "></i>
                                     </div>
                                     <div class="single_service_content ">
-                                        <h4>Optimization</h4>
-                                        <p>Performance engineering from mobile to standalone VR
+                                        <h4>Publishing</h4>
+                                        <p>Mobile to VR end to end publishing capability
                                         </p>
                                     </div>
                                 </div>
@@ -195,6 +228,11 @@
 
 
         </section>
+        <!-- <div class="head_title text-center wow fadeInUp animated-slow">
+                            <h3>WHAT WE DO</h3>
+                            <div class="separator2 "></div>
+                            Make your Virtual vision a reality in <b>30 days</b>
+                        </div>  -->
 
 
 
@@ -214,16 +252,21 @@
 
                                 <div class="col-sm-7 wow fadeInRight" data-wow-duration="700ms">
                                     <div class="head_title text-left">
-                                        <h3>A PLAYABLE RESEARCH LAB</h3>
+                                        <h3>WHAT WE DO</h3>
                                         <div class="separator3"></div>
                                     </div>
 
-                                    <p>CJG Studio is an independent XR lab and games publisher.
-                                        Shipping experimental games and publish the research behind them —
-                                        spatial interaction, 3D interfaces, accessibility, and optimization.</p>
+                                    <p>Develop your virtual vision into reality in as little as <b>30 days</b>.</p>
+
+                                    <p>Tailor-made development packages with <b>24/7 support</b>.</p>
+
+                                    <p>We’ve collaborated with clients from startups to Fortune 500 companies,
+                                        specializing in VR/AR development across platforms.
+                                        Leveraging the latest research, we optimize user engagement in 3D experiences
+                                        and publish to Steam or your preferred storefront.</p>
 
                                     <p>
-                                        <b>Play the research.</b>
+                                        <b>Your immersive future begins here</b>.
                                     </p>
 
 
@@ -232,8 +275,12 @@
                                     <div class="single_about_right_img text-center wow fadeInLeft"
                                         data-wow-duration=".6s">
 
+                                        <!-- <img src="assets/images/ableft.png" alt="" /> -->
+
                                         <video onloadeddata="this.play();" width="400" height="300" playsinline muted>
                                             <source src="assets/media/logo-anim.mp4" type="video/mp4" />
+                                            <source src="video.mp4.webm" type="video/webm" />
+                                            <source src="video.mp4.ogg" type="video/ogg" />
                                             Your browser does not support the video tag or the file format of this
                                             video.
                                         </video>
@@ -276,8 +323,7 @@
                     </div>
                     <!-- POLY-->
                     <div class="col-forth wow fadeInLeft animated-slow">
-                        <a href="https://outlook.office365.com/owa/calendar/vrconsultation@cjgstudio.com/bookings/"
-                            target="_blank" rel="noopener" class="">
+                        <a href="" class="">
                             <div class="game animate-box" style="background-image:url(assets/images/find.jpg); ">
                             </div>
                             <div class="game-heading">
@@ -331,8 +377,7 @@
 
                     <!-- POB-->
                     <div class="col-forth wow fadeInLeft animated-slow">
-                        <a href="https://outlook.office365.com/owa/calendar/vrconsultation@cjgstudio.com/bookings/"
-                            target="_blank" rel="noopener" class="">
+                        <a href="" class="">
                             <div class="game animate-box" style="background-image:url(assets/images/pob.png); ">
                             </div>
                             <div class="game-heading">
@@ -350,42 +395,51 @@
 
 
 
-    <!-- <section id="research" class="work">
+    <section id="projects" class="work">
         <div class="work-container">
             <div class="head_title text-center wow fadeInUp animated-slow">
-                <h3>LATEST RESEARCH</h3>
+                <h3>LATEST PROJECTS</h3>
                 <div class="separator2 "></div>
             </div>
-
-            <ul class="research-list wow fadeInUp animated-slow">
-                <li>
-                    <i class="fas fa-file-alt" aria-hidden="true"></i>
-                    <a href="https://arxiv.org/abs/2405.07335" target="_blank" rel="noopener">Tremor
-                        Reduction for Accessible Ray Based Interaction in VR Applications</a>
-                    <span class="research-year">2024</span>
-                </li>
-                <li>
-                    <i class="fas fa-file-alt" aria-hidden="true"></i>
-                    <a href="https://arxiv.org/abs/2310.13700" target="_blank" rel="noopener">Augmenting
-                        Heritage: An Open-Source Multiplatform AR Application</a>
-                    <span class="research-year">2023</span>
-                </li>
-                <li>
-                    <i class="fas fa-file-alt" aria-hidden="true"></i>
-                    <a href="https://arxiv.org/abs/2304.10541" target="_blank" rel="noopener">Modular 3D
-                        Interface Design for Accessible VR Applications</a>
-                    <span class="research-year">2023</span>
-                </li>
-                <li>
-                    <i class="fas fa-file-alt" aria-hidden="true"></i>
-                    <a href="https://arxiv.org/abs/2304.03652" target="_blank" rel="noopener">An Accessible
-                        Toolkit for 360 VR Studies</a>
-                    <span class="research-year">2023</span>
-                </li>
-            </ul>
-
+    
+            <div class="project-content owl-carousel owl-theme">
+    
+                <div class="col-forth">
+                    <a href="https://github.com/corriedotdev/vr-modular-3d-gui" class="">
+                        <div class="project animate-box" style="background-image:url(assets/images/vrui.jpg);">
+                        </div>
+                        <div class="game-heading">
+                            Modular 3D GUI
+                        </div>
+                    </a>
+                </div>
+    
+                <div class="col-forth">
+                    <a href="https://www.youtube.com/watch?v=9TVqErqVSYk" class="">
+                        <div class="project animate-box" style="background-image:url(assets/images/architect.jpg);">
+                        </div>
+                        <div class="game-heading">
+                            Architecture XR
+                        </div>
+                    </a>
+                </div>
+    
+                <div class="col-forth">
+                    <a href="https://www.youtube.com/watch?v=FrEm2ceM50g" class="">
+                        <div class="project animate-box" style="background-image:url(assets/images/metro.jpg); ">
+                        </div>
+                        <div class="game-heading">
+                            Metro Asset
+                        </div>
+                    </a>
+                </div>
+    
+                <!-- Add more project items here -->
+    
+            </div>
+    
         </div>
-    </section> -->
+    </section>
 
 
 
@@ -408,6 +462,53 @@
                 </div>
 
             </div>
+            <!-- <div class="row ">
+                <div class="col-sm-10 col-sm-offset-1 ">
+                    <div class="main_service_area wow fadeInUp animated-slow sections text-center ">
+
+                        <div class="head_title text-center ">
+                            <h3>Get Notified on Releases</h3>
+                            <p></p>
+                            <div class="separator2 "></div>
+                        </div>
+                        <div id="mc_embed_signup">
+                            <form
+                                action="https://cjgstudio.us19.list-manage.com/subscribe/post?u=2e179bb5bc441434c94e2e65a&amp;id=f93a3ed914"
+                                method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form"
+                                class="validate" target="_blank" novalidate>
+                                <div id="mc_embed_signup_scroll">
+
+                                    <div class="mc-field-group">
+                                        <label for="mce-EMAIL"></span></label>
+                                        <input type="email" value="Enter Email Address" onfocus="this.value=''"
+                                            name="EMAIL" class="required email" id="mce-EMAIL">
+                                    </div>
+
+                                    <div id="mce-responses" class="clear">
+                                        <div class="response" id="mce-error-response" style="display:none"></div>
+                                        <div class="response" id="mce-success-response" style="display:none"></div>
+                                    </div>
+
+                                    <div style="position: absolute; left: -5000px;" aria-hidden="true"><input
+                                            type="text" name="b_2e179bb5bc441434c94e2e65a_f93a3ed914" tabindex="-1"
+                                            value=""></div>
+
+                                    <div class="clear">
+
+                                        <input type="submit" value="Subscribe" name="subscribe"
+                                            id="mc-embedded-subscribe" class="emailbutton">
+                                    </div>
+
+                                </div>
+                            </form>
+                        </div> -->
+
+            <!--End mc_embed_signup-->
+
+        </div>
+        </div>
+
+        </div>
 
         </div>
 
@@ -417,7 +518,7 @@
 
 
     <!--#End clients-->
-    <section style="background: black; position: relative;">
+    <section>
         <div class="container footer">
             <div class="social-icons-box">
                 <a class="social-icon" href="https://store.steampowered.com/search/?publisher=CJG%20Studio%20Ltd"
@@ -426,6 +527,9 @@
                 </a>
                 <a class="social-icon" href="https://www.youtube.com/@cjgstudio" target="_blank">
                     <i class="fab fa-youtube"></i>
+                </a>
+                <a class="social-icon" href="https://discord.com/invite/VZvtTm9zSz" target="_blank">
+                    <i class="fab fa-discord"></i>
                 </a>
             </div>
 
@@ -441,7 +545,7 @@
                         <a href="https://www.cjgstudio.com/privacy">Privacy Policy</a>
                         |
                         <a
-                            href="https://trademarks.ipo.gov.uk/ipo-tmowner/page/search?id=1966329&domain=1">Trademarks</a>
+                            href="https://trademarks.ipo.gov.uk/ipo-tmowner/page/search?id=1369369&domain=1">Trademarks</a>
 
 
                     </p>
@@ -452,7 +556,46 @@
         </div>
     </section>
 
+    <script>
+        $(document).ready(function(){
+          $(".owl-carousel").owlCarousel({
+            items: 3, // Number of items to display
+            loop: true, // Loop the carousel
+            margin: 10, // Margin between items
+            nav: true, // Show next and prev buttons
+            dots: true, // Show pagination dots
+            navText: ["<div class='nav-btn prev-slide'></div>", "<div class='nav-btn next-slide'></div>"], // Customize navigation buttons
+            responsive:{
+              0:{
+                items:1 // Number of items to display for small screens
+              },
+              600:{
+                items:2 // Number of items to display for medium screens
+              },
+              1000:{
+                items:3 // Number of items to display for large screens
+              }
+            }
+          });
+        });
+        </script>
+        
+
+
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=UA-102336259-4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-102336259-4');
+    </script> -->
+
     <script src="assets/js/vendor/jquery-1.11.2.min.js "></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
     <script src="assets/js/vendor/bootstrap.min.js "></script>
 
     <script src="assets/js/jquery.magnific-popup.js "></script>
