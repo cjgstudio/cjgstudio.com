@@ -233,3 +233,10 @@
                         font-size: 60.5%;
                     }
                 }
+                /* Hide the animated C logo video on mobile — it stacks
+                   below the about text and adds a large black block */
+                @media (max-width: 767px) {
+                    .about .single_about_right_img {
+                        display: none;
+                    }
+                }
