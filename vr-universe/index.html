@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR Universe | CJG Studio</title>
+<meta name="description" content="An immersive VR documentary about space, science and how we got there. Coming soon to Steam and Meta Quest.">
+<link rel="canonical" href="https://cjgstudio.com/vr-universe/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VR Universe">
+<meta property="og:description" content="Experience the missions that defined us. An immersive VR documentary, coming soon.">
+<meta property="og:url" content="https://cjgstudio.com/vr-universe/">
+<meta property="og:image" content="https://cjgstudio.com/vr-universe/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../assets/images/icon.ico">
+<link rel="preload" href="fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Montserrat is for the header and footer, the same as the rest of the site -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+<!-- STORE LINKS. When a store page is live, paste its address between the quotes.
+     Both of its buttons then change from "Coming soon to" to "Available on" and open that page. -->
+<script>
+  window.STORE_LINKS = {
+    steam: "",
+    quest: ""
+  };
+</script>
+<script src="page.js" defer></script>
+</head>
+<body>
+
+<!-- The same header as the home page -->
+<header class="bar" id="bar">
+  <a class="brand" href="../#home"><img src="../assets/images/logo_min.png" alt="CJG Studio home" width="102" height="42"></a>
+  <p class="counter" id="counter" aria-hidden="true"><span>Distance from Earth</span><b id="distance">0 km</b></p>
+  <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+  <nav id="menu" aria-label="Main">
+    <a href="../#about">About</a>
+    <a href="../#work">Projects</a>
+    <a href="mailto:games@cjgstudio.com">Contact</a>
+    <span class="status">Available</span>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <!-- THE VIDEO. To swap it, replace video/vr-universe.mp4 and video/poster.jpg, keeping the same names.
+         If the new video has sound, add data-sound to the video tag and a sound button appears. -->
+    <video id="film" src="video/vr-universe.mp4" poster="video/poster.jpg" muted loop playsinline preload="metadata"
+      aria-label="Scenes from VR Universe: a rocket above Earth, a space station, the Sun, an icy moon, Jupiter, a red star and distant galaxies"></video>
+    <div class="film-controls">
+      <button type="button" id="play" hidden>Pause</button>
+      <button type="button" id="sound" hidden>Sound on</button>
+    </div>
+    <div class="hero-text">
+      <h1>VR Universe</h1>
+      <p class="lead">Experience the missions that defined us</p>
+      <div class="stores">
+        <a class="store" data-store="steam"><small>Coming soon to</small>Steam</a>
+        <a class="store" data-store="quest"><small>Coming soon to</small>Meta Quest</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>Space is too big to picture. So stand in it.</h2>
+    <p>VR Universe is an immersive documentary about space, science and how we got there. Sit back and let it come to you, with time to look around.</p>
+  </section>
+
+  <div class="journey">
+    <figure class="stop inset" data-km="0">
+      <img src="images/launch-pad.jpg" width="1200" height="750" loading="lazy" alt="The base of a Saturn V rocket on its launch pad, held by four red arms">
+      <figcaption>Look up from the foot of a Moon rocket.</figcaption>
+    </figure>
+
+    <figure class="stop full" data-km="67">
+      <img src="images/staging.jpg" width="2560" height="1240" loading="lazy" alt="A Saturn V drops its first stage high above a bright blue Earth">
+      <figcaption>Watch it leave the sky behind.</figcaption>
+    </figure>
+
+    <figure class="stop inset" data-km="330000">
+      <img src="images/cabin.jpg" width="1337" height="752" loading="lazy" alt="The control panel inside an Apollo command module, covered in switches and dials">
+      <figcaption>Take a seat inside, most of the way to the Moon.</figcaption>
+    </figure>
+
+    <figure class="stop sun" data-km="150000000">
+      <img src="images/sun.jpg" width="1200" height="1800" loading="lazy" alt="The Sun up close, with a loop of glowing gas rising from its edge">
+      <figcaption>Stand beside the Sun.</figcaption>
+    </figure>
+
+    <figure class="stop inset" data-km="630000000">
+      <img src="images/europa.jpg" width="1280" height="720" loading="lazy" alt="Jagged blue-white ice on Europa, with Jupiter in a black sky">
+      <figcaption>Look out over the ice of Europa, with Jupiter overhead.</figcaption>
+    </figure>
+
+    <figure class="stop inset" data-km="630000000">
+      <img src="images/ocean.jpg" width="1280" height="720" loading="lazy" alt="Dark vents smoking on the floor of a deep blue-green ocean">
+      <figcaption>Then sink into the ocean below. <small>Nobody has seen this place yet. It is imagined from what scientists know so far.</small></figcaption>
+    </figure>
+
+    <figure class="stop inset galaxies" data-km="2.365e19">
+      <img src="images/galaxies.jpg" width="1280" height="720" loading="lazy" alt="Two spiral galaxies side by side in the dark">
+      <figcaption>Keep going, until our whole galaxy fits in front of you.</figcaption>
+    </figure>
+  </div>
+
+  <section class="hands">
+    <h2>Reach out and touch it</h2>
+    <p>There is no pointer to aim. The controls float within arm’s reach, and you press, grab and move them by hand.</p>
+    <p>Distances, dates and orbits come from published sources. Where a scene is imagined, we say so.</p>
+  </section>
+
+  <section class="close">
+    <h2>VR Universe</h2>
+    <div class="stores">
+      <a class="store" data-store="steam"><small>Coming soon to</small>Steam</a>
+      <a class="store" data-store="quest"><small>Coming soon to</small>Meta Quest</a>
+    </div>
+    <p class="contact">Press or questions? <a href="mailto:games@cjgstudio.com">games@cjgstudio.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Pictures and video are from VR Universe while it is still being made. Planet maps by <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, adapted. Star map and some mission models by NASA. VR Universe is not affiliated with, sponsored by or endorsed by NASA.</p>
+  <p>Steam is a trademark of Valve Corporation. Meta Quest is a trademark of Meta Platforms, Inc.</p>
+  <div class="site-footer">
+    <p>Copyright ® 2026 CJG Studio</p>
+    <p><a href="https://find-and-update.company-information.service.gov.uk/company/SC560745">SC560745</a> | <a href="https://www.cjgstudio.com/privacy">Privacy Policy</a> | <a href="https://trademarks.ipo.gov.uk/ipo-tmowner/page/search?id=1369369&amp;domain=1">Trademarks</a></p>
+  </div>
+</footer>
+</body>
+</html>

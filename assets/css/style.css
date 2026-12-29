@@ -866,6 +866,16 @@ input::-ms-input-placeholder {
     float: left;
 }
 
+.game-content .game-wide {
+    width: 100%;
+}
+
+@media screen and (min-width: 1301px) {
+    .game-content .game-wide .game {
+        height: 320px;
+    }
+}
+
 @media screen and (max-width: 1300px) {
     .game-content .col-forth {
         margin: 0 auto;

@@ -1,0 +1,117 @@
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  --space:#000;         /* page background */
+  --white:#fff;
+  --dim:#a9adb8;        /* small print */
+  --sun:#ffb454;        /* the one accent, from the logo's Sun */
+  --edge:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--space);color:var(--white);font:400 1.125rem/1.55 Barlow,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+img{height:auto}
+p,h1,h2,figure{margin:0}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{color:var(--sun)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:4px}
+
+/* the site's own header: clear at the top of the page, black after scrolling */
+.bar{position:fixed;inset:0 0 auto;z-index:300;height:75px;display:flex;align-items:center;padding:0 34px 0 103px;transition:background .3s,box-shadow .3s;font:400 14px/20px Montserrat,Arial,sans-serif;letter-spacing:1px}
+.bar.scrolled{background:#000;box-shadow:0 6px 12px rgba(0,0,0,.589)}
+.brand img{width:81px;height:auto}
+.bar nav{margin-left:auto;display:flex;align-items:center}
+.bar nav a,.status{padding:15px;text-decoration:none;color:#fff}
+.bar nav a:hover{color:#919191}
+.status::before{content:"";display:inline-block;width:12px;height:12px;margin-right:8px;border-radius:50%;background:#63af63;vertical-align:-1px}
+.menu-button{display:none}
+.counter{position:absolute;left:50%;transform:translateX(-50%);opacity:0;transition:opacity .4s;text-align:center;white-space:nowrap;font-family:Barlow,Arial,sans-serif;letter-spacing:0;line-height:1.25}
+.counter.on{opacity:1}
+.counter span{display:block;color:var(--dim);font-size:.9375rem}
+.counter b{font-weight:500;font-size:1.25rem;font-variant-numeric:tabular-nums}
+
+/* video */
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(0,0,0,.5),transparent 22%,transparent 72%,var(--space)),radial-gradient(ellipse 60% 55% at 50% 50%,rgba(0,0,0,.6),rgba(0,0,0,.22))}
+.hero-text{position:absolute;z-index:1;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:75px var(--edge) 40px;text-align:center;text-shadow:0 0 24px rgba(0,0,0,.55)}
+h1,.close h2{font-weight:600;text-transform:uppercase;letter-spacing:.2em;line-height:1.1;margin-right:-.2em}
+h1{font-size:clamp(2rem,7.4vw,6.75rem)}
+.lead{font-size:clamp(1.25rem,2.2vw,2rem);font-weight:500;line-height:1.35;margin-top:.5em;text-wrap:balance}
+.stores{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:clamp(28px,4.5vh,44px)}
+/* store buttons: dark glass with a light rim, like the panels in the headset */
+.store{min-width:210px;padding:12px 28px 14px;border:2px solid rgba(255,255,255,.85);border-radius:14px;background:rgba(8,10,16,.72);color:#fff;text-align:center;text-decoration:none;font-weight:600;font-size:1.5rem;line-height:1.2;text-shadow:none}
+.store small{display:block;font-size:1rem;font-weight:400}
+.store:hover{color:#fff}
+.store[href]{background:#fff;color:#0a0c12}
+.store[href]:hover{box-shadow:0 0 24px rgba(255,255,255,.55);color:#0a0c12}
+.film-controls{position:absolute;z-index:2;right:var(--edge);bottom:clamp(28px,6vh,64px);display:flex;gap:8px}
+.film-controls button{min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.45);border-radius:4px;background:rgba(0,0,0,.55);color:#fff;font:500 1rem Barlow,Arial,sans-serif;cursor:pointer}
+.film-controls button:hover{border-color:var(--sun);color:var(--sun)}
+
+.about{padding:clamp(72px,12vh,140px) var(--edge) clamp(88px,15vh,170px)}
+.about{text-align:center}
+.about h2{font-weight:600;font-size:clamp(1.75rem,3.6vw,3rem);line-height:1.15;text-wrap:balance}
+.about p{max-width:32em;margin:1em auto 0;font-size:clamp(1.25rem,1.9vw,1.625rem);line-height:1.45;text-wrap:pretty}
+
+/* the pictures, captioned like the subtitles in the headset */
+.stop{margin-bottom:clamp(96px,20vh,220px)}
+.stop figcaption{max-width:34em;margin:clamp(20px,3vh,32px) auto 0;padding:0 var(--edge);text-align:center;font-size:clamp(1.25rem,1.9vw,1.625rem);line-height:1.4;text-wrap:balance}
+.stop small{display:block;margin-top:.5em;font-size:1rem;color:var(--dim)}
+.inset img{width:min(100% - 2*var(--edge),1100px);margin:0 auto}
+.full img{width:100%;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
+.full figcaption{margin-top:0}
+.sun{position:relative;display:flex;justify-content:flex-end;align-items:center}
+.galaxies img{mix-blend-mode:screen}
+.sun img{order:1;flex:none;width:auto;height:min(115vh,1200px,85vw);
+  -webkit-mask:linear-gradient(90deg,transparent,#000 22%),linear-gradient(transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;
+  mask:linear-gradient(90deg,transparent,#000 22%),linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
+.sun figcaption{flex:1;margin:0;padding-right:0}
+
+.hands{padding:0 var(--edge) clamp(96px,18vh,190px);display:grid;grid-template-columns:repeat(2,minmax(0,26em));gap:20px clamp(32px,6vw,96px);justify-content:center}
+.hands h2{grid-column:1/-1;font-weight:600;font-size:clamp(1.75rem,3.6vw,3rem);line-height:1.15}
+
+.close{min-height:min(100svh,56.25vw);padding:clamp(96px,16vh,180px) var(--edge) 64px;display:flex;flex-direction:column;align-items:center;text-align:center;
+  background:linear-gradient(var(--space),rgba(0,0,0,.45) 30%,transparent 45%,transparent 70%,var(--space)),url(images/earth-dawn.jpg) center/cover}
+.close h2{font-size:clamp(1.625rem,4.4vw,4rem);margin-right:0;padding-left:.2em}
+.contact{margin-top:auto;padding-top:40vh}
+
+footer{padding:40px var(--edge) 56px;color:var(--dim);font-size:.9375rem}
+footer p{max-width:62em}
+footer p+p{margin-top:.75em}
+.site-footer{margin-top:48px;text-align:center;font:400 14px/1.7 Montserrat,Arial,sans-serif;color:#fff}
+.site-footer p{max-width:none}
+.site-footer a{text-decoration:none}
+
+@media (max-width:767px){
+  .bar{padding:0 30px 0 46px}
+  .counter span{font-size:.875rem}
+  .counter b{font-size:1.0625rem}
+  .menu-button{display:block;margin-left:auto;padding:12px 10px;border:1px solid #ddd;border-radius:4px;background:none;cursor:pointer}
+  .menu-button i{display:block;width:22px;height:2px;background:#fff}
+  .menu-button i+i{margin-top:5px}
+  .bar nav{display:none;position:absolute;inset:75px 0 auto;flex-direction:column;padding:8px 0 16px;background:#141414}
+  .bar nav.open{display:flex}
+}
+@media (max-width:760px){
+  .hero{height:auto;min-height:0;overflow:visible}
+  .hero video{position:static;height:auto;aspect-ratio:1/1}
+  .hero::after{inset:0 0 auto;aspect-ratio:1/1}
+  .hero-text{inset:0 0 auto;aspect-ratio:1/1;padding:75px var(--edge) 24px}
+  .hero{padding-bottom:112px}
+  .hero-text .stores{position:absolute;top:100%;left:var(--edge);right:var(--edge);width:auto;margin-top:20px}
+  .stores{flex-wrap:nowrap;gap:12px;width:100%}
+  .store{flex:1;min-width:0;padding:12px 8px 14px;font-size:1.25rem}
+  h1{letter-spacing:.14em;margin-right:-.14em;font-size:clamp(1.75rem,10.6vw,3.5rem)}
+  .film-controls{bottom:auto;top:calc(100vw - 56px)}
+  .inset img{width:100%}
+  .full img{height:62vw;object-fit:cover;object-position:46% center}
+  .sun{display:block}
+  .sun img{width:100%;height:auto}
+  .sun figcaption{padding:0 var(--edge);margin-top:8px}
+  .hands{grid-template-columns:1fr}
+  .close{background-position:center,30% center;min-height:0}
+}
